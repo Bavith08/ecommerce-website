@@ -1,0 +1,32 @@
+.home-category-box
+{
+    display:flex;
+    justify-content: space-evenly;
+    padding:30px;
+    
+}
+.home-category-image
+{
+    width:250px;
+    height:250px;
+    align-self: center;
+    border-radius: 30px;
+    padding:20px;
+}
+.home-category-image:hover
+{
+filter: drop-shadow(0 0 0.75rem rgb(26, 26, 26));
+transition-duration: 0.3s;
+}
+.category-title
+{
+    font-size: 20px;
+    text-align: center;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+.category-title:hover
+{
+    filter: drop-shadow(0 0 0.75rem rgb(26, 26, 26));
+    transition-duration: 0.3s;
+}

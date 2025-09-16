@@ -1,0 +1,26 @@
+.products-info-box-shop-now
+{
+    padding-top: 70px;
+    position: relative;
+    right:50px;
+    float:right;
+    display: flex;
+    flex-wrap: wrap;
+    gap:30px;
+    width: 600px;
+    flex-direction: column;
+}
+.image-box
+{
+    padding:20px;
+    position: relative;
+    top:100px;
+    left:80px;
+    float:left;
+}
+.product-details-image
+{
+    width: 400px;
+    height:400px;
+
+}
